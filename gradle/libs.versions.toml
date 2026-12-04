@@ -5,6 +5,7 @@ android-minSdk = "24"
 android-compileSdk = "37"
 android-targetSdk = "37"
 androidx-activityCompose = "1.13.0"
+material3 = "1.12.0-alpha03"
 kotlin = "2.5.0"
 
 [libraries]
